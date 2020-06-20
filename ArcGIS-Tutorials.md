@@ -228,7 +228,7 @@ var layer = new FeatureLayer({
 map.add(layer);
 ```
 
-## `FeatureLayer`的定位點標籤
+## `FeatureLayer`的定位點標籤 - CustomFeatureLayerLabel
 
 ```javascript
 // 建立標籤的屬性
